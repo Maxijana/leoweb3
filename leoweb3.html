@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Allroundhandwerker & Gartenarbeit Schäfer</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5dc; /* bež */
+      color: #333;
+    }
+    header {
+      background: url('https://source.unsplash.com/1600x600/?construction,tools') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      color: #2e7d32; /* zelena */
+    }
+    .services ul {
+      list-style: none;
+      padding: 0;
+    }
+    .services li {
+      background: #e8f5e9;
+      margin: 10px 0;
+      padding: 15px;
+      border-left: 5px solid #2e7d32;
+    }
+    form {
+      background: #e8f5e9;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    form label {
+      display: block;
+      margin-top: 10px;
+    }
+    form input, form textarea, form button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+    form button {
+      background: #2e7d32;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #1b5e20;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #2e7d32;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ALLROUNDHANDWERKER &<br>GARTENARBEIT SCHÄFER</h1>
+  </header>
+
+  <section id="ueber-uns">
+    <h2>Über uns</h2>
+    <p>Wir sind ein vielseitiges Handwerksunternehmen mit jahrelanger Erfahrung in den Bereichen Bau, Renovierungen und Gartenarbeit. Unser Ziel ist es, Ihnen professionelle, zuverlässige und hochwertige Leistungen anzubieten.</p>
+  </section>
+
+  <section id="services" class="services">
+    <h2>Unsere Services</h2>
+    <ul>
+      <li>Montage von Küchen und Möbeln</li>
+      <li>Renovierungen und Reparaturen</li>
+      <li>Plasterarbeiten und Wegebau</li>
+      <li>Garten- und Landschaftsbau</li>
+    </ul>
+  </section>
+
+  <section id="kontakt">
+    <h2>Kontakt</h2>
+    <form action="https://formspree.io/f/mjkvknze" method="POST">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">E-Mail</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Nachricht</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">Anfrage senden</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Allroundhandwerker & Gartenarbeit Schäfer</p>
+  </footer>
+
+</body>
+</html>
